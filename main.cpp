@@ -62,4 +62,4 @@ int main() {
   	cout<<"Ruta recorrida por el Avatar en el tablero:"<<endl;
   	jugador.imprimirSolucion();
 return 0;
-}
+}//pepe
